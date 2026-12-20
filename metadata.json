@@ -1,0 +1,6 @@
+{
+  "name": "Nasken Coffee",
+  "description": "The East Coast's preferred coffee shop — handcrafted coffee, NCM Bakery pastries, Nasken Rush express pickup, outlets, news, and café corner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
