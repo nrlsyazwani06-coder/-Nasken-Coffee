@@ -47,7 +47,7 @@ export function HomeSection({
                 onClick={() => onNavigate('outlet')}
                 className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-[#F5B82E] hover:bg-[#F7C752] text-[#17231C] font-bold text-sm transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
-                <span>Locate Us</span>
+                <span>Located Us</span>
                 <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
               </button>
 
